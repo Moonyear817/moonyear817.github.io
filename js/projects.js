@@ -1,5 +1,5 @@
-import { projects } from './project-data.js?v=f6b85e31c01d';
-import { currentLanguage, translate } from './i18n.js?v=f6b85e31c01d';
+import { projects } from './project-data.js?v=d4db57040a30';
+import { currentLanguage, translate } from './i18n.js?v=d4db57040a30';
 
 const list = document.querySelector('.project-list');
 const reader = document.querySelector('#project-reader');

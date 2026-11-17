@@ -44,3 +44,72 @@
 .spatial-desk .win > :not(.bar) {
   opacity: var(--detail-opacity, 1);
 }
+
+#journey-nav { display: none; }
+
+@media (max-width: 899px), (max-height: 500px) and (pointer: coarse) {
+  #journey-nav {
+    position: fixed;
+    z-index: 5;
+    inset-inline: max(16px, env(safe-area-inset-left)) max(16px, env(safe-area-inset-right));
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    max-width: 420px;
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 4px;
+    gap: 8px;
+    border: 2px solid var(--ink);
+    background: var(--paper);
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  #journey-nav a {
+    display: grid;
+    place-items: center;
+    min-width: 0;
+    min-height: 44px;
+    padding: 6px 4px;
+    color: var(--ink);
+    font: 400 12px/1.4 var(--px);
+    text-decoration: none;
+    text-align: center;
+    overflow-wrap: anywhere;
+    touch-action: manipulation;
+  }
+  #journey-nav a[aria-current], #journey-nav a:active {
+    color: var(--paper);
+    background: var(--ink);
+  }
+  #journey-nav a:focus-visible {
+    outline: 2px solid var(--red);
+    outline-offset: -2px;
+  }
+  html:is(.reading, .viewing-project, .contact-open) #journey-nav { display: none; }
+  .spatial-desk .bar { min-height: 32px; }
+  .spatial-desk .body { padding: 16px 14px 10px; }
+  .spatial-desk .note { line-height: 1.5; }
+  .spatial-desk .keys { margin-left: -10px; }
+  .spatial-desk .keys :is(a, button) { width: 44px; height: 44px; touch-action: manipulation; }
+  .spatial-desk .list a { min-height: 56px; line-height: 1.4; }
+  .spatial-desk .list .k { white-space: normal; }
+  .spatial-desk .project-list a { min-height: 64px; }
+  .spatial-desk :is(.project-list, .list) a { overflow-wrap: anywhere; touch-action: manipulation; }
+  .reader-controls { gap: 8px; }
+  .reader-controls :is(a, button), #language-toggle, #theme-toggle { width: 44px; height: 44px; }
+  #theme-toggle { right: calc(max(8px, env(safe-area-inset-right)) + 48px); }
+  #wechat-close { width: 44px; height: 44px; }
+  .project-content { padding-inline: max(20px, env(safe-area-inset-left)) max(20px, env(safe-area-inset-right)); }
+}
+
+@media (max-height: 500px) and (pointer: coarse) {
+  .spatial-desk .bar { min-height: 28px; }
+  .spatial-desk .body { padding-block: 10px 4px; }
+  .spatial-desk .note { font-size: 16px; line-height: 1.3; }
+  .spatial-desk .aff { margin-top: 6px; }
+  .spatial-desk .keys { margin-top: 4px; }
+  .spatial-desk .list { padding-block: 4px; }
+  .spatial-desk .list a { min-height: 44px; padding-block: 6px; font-size: 16px; }
+  .spatial-desk .list small { line-height: 1.25; }
+  .spatial-desk .list li.todo { padding-block: 6px; }
+  .spatial-desk .project-list a { min-height: 48px; padding-block: 10px; font-size: 16px; }
+}

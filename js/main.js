@@ -1,9 +1,9 @@
 import * as THREE from 'three';
 import { Reflector } from 'three/addons/Reflector.js';
-import { buildScene } from './scene.js?v=f6b85e31c01d';
-import { sample } from './path.js?v=f6b85e31c01d';
-import { isNight } from './theme.js?v=f6b85e31c01d';
-import { createPortalPanels } from './portal-panels.js?v=f6b85e31c01d';
+import { buildScene } from './scene.js?v=d4db57040a30';
+import { sample } from './path.js?v=d4db57040a30';
+import { isNight } from './theme.js?v=d4db57040a30';
+import { createPortalPanels } from './portal-panels.js?v=d4db57040a30';
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];
@@ -52,15 +52,26 @@ resize();
 }
 
 // ───────── 滚动 → 镜头 ─────────
-// 前半段（#runway）滚动推动镜头走完全程；之后镜头停在主厅，窗口从下面浮上来。
+// 展板固定在沿途空间中，滚动推动镜头走完全程，终点停在主厅。
 const runway = $('#runway');
 let target = 0, cur = 0;
+let journeyWidth = innerWidth;
 function progress() {
   const max = runway.offsetHeight - innerHeight * 0.15;
   return Math.min(1, Math.max(0, scrollY / max));
 }
-addEventListener('scroll', () => { target = progress(); }, { passive: true });
+addEventListener('scroll', () => {
+  // A rotation can clamp scrollY before resize fires. Keep the last intentional
+  // journey position until the new runway dimensions have been applied.
+  if (innerWidth === journeyWidth) target = progress();
+}, { passive: true });
 target = cur = progress();
+addEventListener('resize', () => {
+  if (innerWidth !== journeyWidth) {
+    journeyWidth = innerWidth;
+    scrollTo(0, target * (runway.offsetHeight - innerHeight * .15));
+  } else target = progress();
+});
 
 const _pos = new THREE.Vector3(), _tgt = new THREE.Vector3();
 function placeCamera(u, t) {

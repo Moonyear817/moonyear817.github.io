@@ -1,5 +1,5 @@
-import { locales } from './locales.js?v=f6b85e31c01d';
-import { articles } from './article-data.js?v=f6b85e31c01d';
+import { locales } from './locales.js?v=d4db57040a30';
+import { articles } from './article-data.js?v=d4db57040a30';
 
 const root = document.documentElement;
 const reader = document.querySelector('#reader');
