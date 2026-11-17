@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { sample } from './path.js?v=d4db57040a30';
+import { sample } from './path.js?v=c1e36ba20cc9';
 
 // Original spatial-exhibit proposal. All windows are placed once in world
 // space. No entrance animation, retreat, camera following or animated scaling.
@@ -8,7 +8,7 @@ const STATIONS = [
   { id: 'about', sections: ['about'], read: .238,
     position: [12, 10.8, 280], width: 24, pixels: 420, yaw: -.3 },
   { id: 'projects', sections: ['projects'], read: .566,
-    position: [6, 10.9, -14], width: 16, pixels: 420, yaw: 0 },
+    position: [-12, 10.9, -14], width: 16, pixels: 420, yaw: 0 },
   { id: 'articles', sections: ['articles'], read: .812, anchor: 'top',
     position: [-6, 10.8, -164], width: 11.2, pixels: 420, yaw: 0 },
   { id: 'thoughts', sections: ['thoughts'], read: .812, anchor: 'top',
