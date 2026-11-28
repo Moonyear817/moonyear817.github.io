@@ -37,8 +37,7 @@ export const locales = {
     "gallery": "成品展示",
     "makingOf": "制作过程",
     "articleTitle": "启示录 · 新天新地",
-    "email": "邮箱",
-    "location": "浙江杭州"
+    "email": "邮箱"
   },
   "en": {
     "name": "English",
@@ -77,8 +76,7 @@ export const locales = {
     "gallery": "Gallery",
     "makingOf": "Making of",
     "articleTitle": "Revelation · A New Heaven and a New Earth",
-    "email": "Email",
-    "location": "Hangzhou, Zhejiang"
+    "email": "Email"
   },
   "ja": {
     "name": "日本語",
@@ -117,8 +115,7 @@ export const locales = {
     "gallery": "完成画像",
     "makingOf": "制作工程",
     "articleTitle": "ヨハネの黙示録 · 新しい天と地",
-    "email": "メール",
-    "location": "浙江省・杭州"
+    "email": "メール"
   },
   "de": {
     "name": "Deutsch",
@@ -151,8 +148,7 @@ export const locales = {
     "contact": "Kontakt",
     "themeLight": "Zum Tagmodus wechseln",
     "themeDark": "Zum Nachtmodus wechseln",
-    "email": "E-Mail",
-    "location": "Hangzhou, Zhejiang"
+    "email": "E-Mail"
   },
   "fr": {
     "name": "Français",
@@ -185,8 +181,7 @@ export const locales = {
     "contact": "Contact",
     "themeLight": "Passer en mode jour",
     "themeDark": "Passer en mode nuit",
-    "email": "E-mail",
-    "location": "Hangzhou, Zhejiang"
+    "email": "E-mail"
   },
   "es": {
     "name": "Español",
@@ -219,8 +214,7 @@ export const locales = {
     "contact": "Contacto",
     "themeLight": "Cambiar a modo día",
     "themeDark": "Cambiar a modo noche",
-    "email": "Correo electrónico",
-    "location": "Hangzhou, Zhejiang"
+    "email": "Correo electrónico"
   },
   "ko": {
     "name": "한국어",
@@ -259,8 +253,7 @@ export const locales = {
     "gallery": "완성 이미지",
     "makingOf": "제작 과정",
     "articleTitle": "요한계시록 · 새 하늘과 새 땅",
-    "email": "이메일",
-    "location": "저장성 항저우"
+    "email": "이메일"
   },
   "la": {
     "name": "Latina",
@@ -293,8 +286,7 @@ export const locales = {
     "contact": "Contactus",
     "themeLight": "Modum diurnum elige",
     "themeDark": "Modum nocturnum elige",
-    "email": "Epistula electronica",
-    "location": "Hangzhou, Zhejiang"
+    "email": "Epistula electronica"
   },
   "ru": {
     "name": "Русский",
@@ -333,8 +325,7 @@ export const locales = {
     "gallery": "Галерея",
     "makingOf": "Процесс создания",
     "articleTitle": "Откровение · Новое небо и новая земля",
-    "email": "Электронная почта",
-    "location": "Ханчжоу, Чжэцзян"
+    "email": "Электронная почта"
   },
   "pt": {
     "name": "Português",
@@ -367,8 +358,7 @@ export const locales = {
     "contact": "Contato",
     "themeLight": "Mudar para o modo diurno",
     "themeDark": "Mudar para o modo noturno",
-    "email": "E-mail",
-    "location": "Hangzhou, Zhejiang"
+    "email": "E-mail"
   },
   "nl": {
     "name": "Nederlands",
@@ -401,8 +391,7 @@ export const locales = {
     "contact": "Contact",
     "themeLight": "Naar dagmodus",
     "themeDark": "Naar nachtmodus",
-    "email": "E-mail",
-    "location": "Hangzhou, Zhejiang"
+    "email": "E-mail"
   },
   "vi": {
     "name": "Tiếng Việt",
@@ -435,8 +424,7 @@ export const locales = {
     "contact": "Liên hệ",
     "themeLight": "Chuyển sang chế độ ban ngày",
     "themeDark": "Chuyển sang chế độ ban đêm",
-    "email": "Email",
-    "location": "Hàng Châu, Chiết Giang"
+    "email": "Email"
   },
   "th": {
     "name": "ไทย",
@@ -469,8 +457,7 @@ export const locales = {
     "contact": "ติดต่อ",
     "themeLight": "เปลี่ยนเป็นโหมดกลางวัน",
     "themeDark": "เปลี่ยนเป็นโหมดกลางคืน",
-    "email": "อีเมล",
-    "location": "หางโจว เจ้อเจียง"
+    "email": "อีเมล"
   },
   "hi": {
     "name": "हिन्दी",
@@ -503,8 +490,7 @@ export const locales = {
     "contact": "संपर्क",
     "themeLight": "दिन मोड में बदलें",
     "themeDark": "रात मोड में बदलें",
-    "email": "ईमेल",
-    "location": "हांगझोउ, झेजियांग"
+    "email": "ईमेल"
   },
   "he": {
     "name": "עברית",
@@ -537,7 +523,6 @@ export const locales = {
     "contact": "יצירת קשר",
     "themeLight": "מעבר למצב יום",
     "themeDark": "מעבר למצב לילה",
-    "email": "דוא״ל",
-    "location": "האנגג'ואו, ג'ג'יאנג"
+    "email": "דוא״ל"
   }
 };
