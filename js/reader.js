@@ -1,6 +1,6 @@
-import { createGlyphRain } from './glyph-rain.js?v=1b4322ee4579';
-import { initLanguage, renderArticle, translate } from './i18n.js?v=1b4322ee4579';
-import { articles } from './article-data.js?v=1b4322ee4579';
+import { createGlyphRain } from './glyph-rain.js?v=ca53589f4b41';
+import { initLanguage, renderArticle, translate } from './i18n.js?v=ca53589f4b41';
+import { articles } from './article-data.js?v=ca53589f4b41';
 
 const reader = document.querySelector('#reader');
 const closeLink = document.querySelector('#close');
