@@ -27,64 +27,20 @@ export const projects = [
       "ru": "Сухопутный корабль Rhodes Island"
     },
     "description": {
-      "zh": "以《明日方舟》的罗德岛号为参考，逐步打磨舰体比例、装甲分板、履带和灯具。图集收录了四号谷地的白模全景，以及荒原、舰尾和夜间灯光的渲染图。",
-      "en": "A study of the Rhodes Island landship from Arknights, from hull proportions and armor panels to tracks and lighting. The gallery includes a clay view of Valley IV, desert and stern views, and a night render.",
-      "ja": "『アークナイツ』のロドス艦を参考に、船体の比率や外装パネルの分割、履帯、照明を作り込みました。四号谷地の白模型の全景と、荒野、船尾、夜間照明のレンダリングを掲載しています。",
-      "ko": "『명일방주』의 로도스 아일랜드 육상함을 참고해 선체 비율과 장갑판 분할, 궤도, 조명 등을 다듬었습니다. 4번 협곡의 화이트 모델 전경과 황야, 선미, 야간 조명 렌더링을 담았습니다.",
-      "ru": "Модель сухопутного корабля Rhodes Island из Arknights. Я проработал пропорции корпуса, броневые панели, гусеницы и освещение. В галерее можно увидеть белую модель в Долине IV, корабль в пустоши, вид с кормы и ночную сцену."
+      "zh": "我把《明日方舟》里的罗德岛号开进了四号谷地，又让它翻越雪岭。从履带、悬挂到整座甲板，我用 Blender 和 Python 一层层搭起这艘陆行舰。我想让人从一道水痕、一排雪辙里，看出它有多重。",
+      "en": "I built the Rhodes Island landship from Arknights in Blender and Python, from the tracks and suspension up to the deck. In the shallows of Valley IV and the snow of a mountain pass, I wanted the wake and the ruts to tell you how heavy the ship is.",
+      "ja": "『アークナイツ』のロドス艦を、履帯やサスペンションから甲板まで、BlenderとPythonで作りました。四号谷地の浅瀬に残る波と雪山の轍から、陸上艦の重さが伝わるように工夫しました。",
+      "ko": "Blender와 Python으로 『명일방주』의 로도스 아일랜드 육상함을 궤도와 현가 장치부터 갑판까지 만들었습니다. 4번 협곡의 얕은 물에 남은 파문과 눈 덮인 산길에 패인 자국으로 선체의 무게를 표현하고 싶었습니다.",
+      "ru": "В Blender и Python я воссоздал сухопутный корабль Rhodes Island из Arknights, от гусениц и подвески до палубы. Мне хотелось, чтобы массу машины можно было почувствовать по волнам на мелководье Долины IV и глубоким следам в снегу на перевале."
     },
     "credit": {
-      "zh": "角色与世界观来自《明日方舟》，模型与画面为同人制作。",
-      "en": "Fan work based on the characters and world of Arknights.",
-      "ja": "キャラクターと世界観は『アークナイツ』に基づくファン制作です。",
-      "ko": "캐릭터와 세계관은 『명일방주』에 기반한 팬 창작입니다.",
-      "ru": "Фанатская работа по мотивам персонажей и мира Arknights."
+      "zh": "《明日方舟》与《明日方舟：终末地》同人作品。陆行舰模型、场景搭建与渲染为个人创作。",
+      "en": "Fan art based on Arknights and Arknights: Endfield. Landship modeling, scene assembly and rendering by the artist.",
+      "ja": "『アークナイツ』『アークナイツ：エンドフィールド』のファンアートです。艦のモデリング、シーン構築、レンダリングを個人で行いました。",
+      "ko": "『명일방주』와 『명일방주: 엔드필드』의 팬 작품입니다. 육상함 모델링과 장면 구성, 렌더링을 직접 작업했습니다.",
+      "ru": "Фанатская работа по мотивам Arknights и Arknights: Endfield. Моделирование корабля, сборка сцен и рендеринг выполнены автором."
     },
-    "thumb": "./assets/projects/rhodes-thumb.jpg",
-    "gallery": [
-      {
-        "src": "./assets/projects/rhodes-valley-iv-preview.jpg",
-        "original": "./assets/projects/rhodes-valley-iv-blender.png",
-        "caption": {
-          "zh": "四号谷地 · 峡口全景｜Blender 白模视口，28 mm",
-          "en": "Valley IV · Gorge panorama | Blender clay viewport, 28 mm",
-          "ja": "四号谷地・峡谷入口の全景｜Blenderのソリッド表示、28 mm",
-          "ko": "4번 협곡 입구 전경 · Blender 화이트 모델 뷰포트, 28 mm",
-          "ru": "Долина IV · Панорама ущелья в Blender, белая модель, 28 мм"
-        }
-      },
-      {
-        "src": "./assets/projects/rhodes-1.jpg",
-        "wide": true,
-        "caption": {
-          "zh": "荒原中的罗德岛号",
-          "en": "Rhodes Island in the desert",
-          "ja": "荒野のロドス艦",
-          "ko": "황야의 로도스 아일랜드",
-          "ru": "Rhodes Island в пустоши"
-        }
-      },
-      {
-        "src": "./assets/projects/rhodes-2.jpg",
-        "caption": {
-          "zh": "船尾与上层结构",
-          "en": "Stern and superstructure",
-          "ja": "船尾と上部構造",
-          "ko": "선미와 상부 구조",
-          "ru": "Кормовая часть и надстройки"
-        }
-      },
-      {
-        "src": "./assets/projects/rhodes-3.jpg",
-        "caption": {
-          "zh": "夜间灯光",
-          "en": "Night lighting",
-          "ja": "夜間照明",
-          "ko": "야간 조명",
-          "ru": "Ночное освещение"
-        }
-      }
-    ],
+    "thumb": "./assets/projects/rhodes/valley-thumb.jpg",
     "process": {
       "tools": "Blender · Python · Cycles · Godot",
       "steps": [
@@ -122,12 +78,16 @@ export const projects = [
           "image": {
             "src": "./assets/projects/rhodes-process-tracks.jpg",
             "caption": {
-              "zh": "履带位置与支撑关系的修改对照；下方附官方模型参考。",
+              "zh": "履带位置与支撑关系的修改对照，下方附官方模型参考。",
               "en": "Track-layout revisions, with official scale-model references at the bottom.",
               "ja": "履帯と支持構造の修正比較。下段は公式模型の参考写真。",
               "ko": "궤도 위치와 지지 구조의 수정 비교. 아래에는 공식 모형 참고 사진을 배치했습니다.",
               "ru": "Сравнение расположения гусениц и опор до и после правок; внизу — фотографии официальной модели."
-            }
+            },
+            "size": [
+              1350,
+              1800
+            ]
           }
         },
         {
@@ -153,7 +113,11 @@ export const projects = [
               "ja": "船体表面、履帯、照明器具の写実化前後。",
               "ko": "선체 표면, 궤도와 조명 기구의 사실화 전후 비교.",
               "ru": "Сравнение обработки поверхности корпуса, гусениц и светильников."
-            }
+            },
+            "size": [
+              1350,
+              1800
+            ]
           }
         },
         {
@@ -165,16 +129,489 @@ export const projects = [
             "ru": "Рендеры и показ в реальном времени"
           },
           "body": {
-            "zh": "在荒原、近景与夜景中分别检查整体轮廓、材质和细节，再输出展示图。另将材质烘焙并导出到 Godot，检查实时环境中的比例、贴图和舰体层次。",
+            "zh": "制作早期的荒原场景时，我用远景看轮廓，切到近景检查材质和小零件，再用夜景检查灯光。我也曾将材质烘焙后导入 Godot，在实时画面中核对舰体比例和贴图。",
             "en": "Desert views, close-ups and night renders check the silhouette, materials and small details at different scales. Baked materials and a Godot export provide a separate real-time view of the model’s proportions and surface treatment.",
             "ja": "荒野、近接、夜景の各視点で輪郭、素材、細部を確認して展示画像を出力しました。マテリアルをベイクしてGodotにも書き出し、リアルタイム環境で比率、テクスチャ、船体の立体感を確認しています。",
             "ko": "황야, 근접 화면과 야경에서 전체 윤곽, 재질과 세부를 점검한 뒤 전시 이미지를 출력했습니다. 재질을 베이크해 Godot으로 내보내고 실시간 환경에서 비율, 텍스처와 선체의 입체감을 확인했습니다.",
             "ru": "Общий вид в пустоши, крупные планы и ночные кадры использовались для проверки силуэта, материалов и деталей. Материалы также запекались для экспорта в Godot, где проверялись пропорции, текстуры и объём корпуса в реальном времени."
           }
+        },
+        {
+          "title": {
+            "zh": "外排悬挂如何接到舰体上",
+            "en": "Connecting the suspension to the hull",
+            "ja": "サスペンションと船体の接続",
+            "ko": "현가 장치와 선체의 연결",
+            "ru": "Крепление подвески к корпусу"
+          },
+          "body": {
+            "zh": "以 T03 为例，沿着两支缓冲缸，可以从舷侧横梁一直追到下方的贯穿销。为这套外排悬挂，我把上下支座、成对缓冲缸和轮边导靴拆分成 56 组网格，共 6,612 个零件。它们按静帧的装配位置建模。",
+            "en": "On T03, follow each damper from the hull crossmember to the through-pin at its lower end. I split the mounts, dampers and wheel guides into 56 mesh groups containing 6,612 components, assembled for still images.",
+            "ja": "T03では、2本のダンパーを舷側の横梁から下端の貫通ピンまでたどれます。上下の取付座、ダンパー、転輪のガイドを56組のメッシュに分け、計6,612点の部品を静止画用に組み立てました。",
+            "ko": "T03의 완충기 두 개를 따라가면 현측 가로보에서 아래쪽 관통 핀까지 연결됩니다. 위아래 지지대와 완충기, 가이드를 56개 메시 그룹으로 나누고 부품 6,612개를 정지 장면에 맞춰 배치했습니다.",
+            "ru": "На T03 можно проследить путь от поперечной балки корпуса через амортизаторы к нижним пальцам. Для статичных кадров я собрал опоры, амортизаторы и направляющие в 56 групп сеток из 6 612 деталей."
+          },
+          "image": {
+            "src": "./assets/projects/rhodes/bogie-small.jpg",
+            "size": [
+              1680,
+              1260
+            ],
+            "caption": {
+              "zh": "T03 · 上下支座、双缸和五只负重轮",
+              "en": "T03 · Upper and lower mounts, dampers and five wheels",
+              "ja": "T03・上下の取付座、ダンパーと5つの転輪",
+              "ko": "T03 · 지지대와 완충기, 전륜 다섯 개",
+              "ru": "T03 · Опоры, амортизаторы и пять катков"
+            },
+            "original": "./assets/projects/rhodes/bogie.jpg"
+          }
+        },
+        {
+          "title": {
+            "zh": "履带经过水面和雪地",
+            "en": "Tracks in water and snow",
+            "ja": "水辺と雪上の履帯",
+            "ko": "물가와 눈 위의 궤도",
+            "ru": "Гусеницы в воде и на снегу"
+          },
+          "body": {
+            "zh": "轮臂上移后，我重新计算了钢板上的水膜，让水痕贴住新轮组。到了雪山，我给六道压痕分别做了槽底和齿纹，在舰体周围铺了 2,052 块碎雪，留出几处能看见轮底的缺口。",
+            "en": "After raising the suspension arms, I recalculated the water film on the steel so it followed the new wheel assemblies. In the snow scene I modeled six separate ruts with tread marks and placed 2,052 snow fragments around the ship, leaving gaps that reveal the bottoms of the wheels.",
+            "ja": "アームの位置を上げた後、鋼板の水膜を再計算しました。雪山では6本の轍にそれぞれ履帯の歯跡を刻み、艦の周囲に2,052個の雪の塊を置いて、転輪の下がのぞく隙間を残しました。",
+            "ko": "현가 암을 위로 올리고 강판의 수막이 새 바퀴에 맞도록 다시 계산했습니다. 설산에서는 여섯 줄의 궤도 자국에 톱니 무늬를 새기고 함체 주위에 눈 조각 2,052개를 배치했습니다. 군데군데 바퀴 아래가 보이도록 틈을 남겼습니다.",
+            "ru": "После переноса рычагов я заново рассчитал плёнку воды на стали. В снегу смоделировал шесть колей с отпечатками траков. Вокруг корабля разместил 2 052 куска снега, оставив просветы под катками."
+          },
+          "image": {
+            "src": "./assets/projects/rhodes/damper-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "从 T03 到 T04 · 泥水中的轮组",
+              "en": "T03 to T04 · Bogies in the shallows",
+              "ja": "浅瀬を進むT03とT04の台車",
+              "ko": "얕은 물을 지나는 T03과 T04 대차",
+              "ru": "Тележки T03 и T04 на мелководье"
+            },
+            "original": "./assets/projects/rhodes/damper.jpg"
+          }
         }
       ]
     },
-    "parent": "modeling"
+    "parent": "modeling",
+    "medium": "Blender 5.2 · Python · Cycles",
+    "chapters": [
+      {
+        "slug": "valley",
+        "label": {
+          "zh": "四号谷地",
+          "en": "Valley IV",
+          "ja": "四号谷地",
+          "ko": "4번 협곡",
+          "ru": "Долина IV"
+        },
+        "title": {
+          "zh": "四号谷地 · 雾峡过站",
+          "en": "Valley IV · Through the mist",
+          "ja": "四号谷地・霧の峡谷を抜けて",
+          "ko": "4번 협곡 · 안개 속을 지나",
+          "ru": "Долина IV · Сквозь туман"
+        },
+        "description": {
+          "zh": "雨刚停，左岸的吊机还隐在雾里，右岸露出一簇簇源石。28 毫米镜头收下整条河谷。靠近水面，能看见轮缘挂着湿泥，细碎的白沫顺着履带往后散。",
+          "en": "The rain has just stopped. Cranes fade into mist on the left bank, opposite clusters of Originium. A 28 mm lens takes in the valley. Down at water level, mud clings to the wheels and flecks of foam trail behind the tracks.",
+          "ja": "雨上がりの谷。左岸のクレーンはまだ霧の中にあり、右岸には源石の結晶が顔を出しています。28 mmのレンズで谷を広く捉え、水面近くでは転輪に付いた泥や履帯の後ろに散る泡を描きました。",
+          "ko": "비가 그친 뒤 왼쪽 강변의 크레인은 안개에 잠기고 오른쪽에는 오리지늄 결정이 드러납니다. 28 mm 렌즈로 계곡을 담았습니다. 수면 가까이에서는 바퀴에 묻은 진흙과 궤도 뒤로 흩어지는 거품이 보입니다.",
+          "ru": "Дождь только что кончился. Слева в тумане едва видны краны, справа из земли выступают кристаллы оригиния. Объектив 28 мм охватывает всю долину. У самой воды видны грязь на катках и полоски пены за гусеницами."
+        },
+        "thumb": "./assets/projects/rhodes/valley-thumb.jpg",
+        "images": [
+          {
+            "src": "./assets/projects/rhodes/gorge-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "峡口全景 · 雨后的四号谷地",
+              "en": "Valley IV after the rain",
+              "ja": "雨上がりの四号谷地",
+              "ko": "비가 갠 4번 협곡 전경",
+              "ru": "Долина IV после дождя"
+            },
+            "original": "./assets/projects/rhodes/gorge.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/meadow.jpg",
+            "size": [
+              1200,
+              1200
+            ],
+            "caption": {
+              "zh": "草坡上的视角 · 舰首与系留气球",
+              "en": "Bow and tethered balloon from the grassy bank",
+              "ja": "草地から見た艦首と係留気球",
+              "ko": "풀밭에서 바라본 함수와 계류 기구",
+              "ru": "Нос корабля и привязной аэростат с травянистого берега"
+            }
+          },
+          {
+            "src": "./assets/projects/rhodes/ford.jpg",
+            "size": [
+              1200,
+              1200
+            ],
+            "caption": {
+              "zh": "履带破水 · 轮缘附泥和舱壁风机",
+              "en": "At the waterline · wet tracks and recessed fans",
+              "ja": "水際の履帯と隔壁に収めたファン",
+              "ko": "물살을 가르는 궤도와 격벽의 팬",
+              "ru": "У кромки воды · гусеницы и встроенные вентиляторы"
+            }
+          },
+          {
+            "src": "./assets/projects/rhodes/cliff-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "断崖下的罗德岛号",
+              "en": "Beneath the cliffs",
+              "ja": "断崖の下のロドス艦",
+              "ko": "절벽 아래의 로도스 아일랜드",
+              "ru": "Под отвесными скалами"
+            },
+            "original": "./assets/projects/rhodes/cliff.jpg",
+            "wide": true
+          },
+          {
+            "src": "./assets/projects/rhodes-valley-iv-preview.jpg",
+            "original": "./assets/projects/rhodes-valley-iv-blender.png",
+            "caption": {
+              "zh": "四号谷地 · 峡口全景｜Blender 白模视口，28 mm",
+              "en": "Valley IV · Gorge panorama | Blender clay viewport, 28 mm",
+              "ja": "四号谷地・峡谷入口の全景｜Blenderのソリッド表示、28 mm",
+              "ko": "4번 협곡 입구 전경 · Blender 화이트 모델 뷰포트, 28 mm",
+              "ru": "Долина IV · Панорама ущелья в Blender, белая модель, 28 мм"
+            },
+            "size": [
+              2048,
+              1001
+            ],
+            "wide": true
+          }
+        ]
+      },
+      {
+        "slug": "snow",
+        "label": {
+          "zh": "雪岭穿行",
+          "en": "Snow pass",
+          "ja": "雪の峠",
+          "ko": "설산 횡단",
+          "ru": "Перевал"
+        },
+        "title": {
+          "zh": "雪岭穿行 · 重舰破雪",
+          "en": "Snow pass · Breaking through",
+          "ja": "雪の峠・深雪をかき分けて",
+          "ko": "설산 횡단 · 눈을 가르는 육상함",
+          "ru": "Перевал · Через глубокий снег"
+        },
+        "description": {
+          "zh": "07 号运输车从雪谷前方经过。贴近地面看，履带前缘掀起硬雪，雪块在两侧堆成断续的矮墙。镜头抬到舰尾上方，能看见六道压痕里的齿纹和落回槽底的碎雪。",
+          "en": "Transport 07 crosses the valley ahead of the ship. At ground level the tracks break the crust and push chunks of snow into uneven banks. From above the stern, six ruts show individual tread marks and snow that has fallen back into the grooves.",
+          "ja": "雪上輸送車07号が谷を横切ります。地表に近づくと、履帯が硬い雪を割り、両脇に雪の塊を押し上げています。艦尾の上からは、6本の轍に残った歯跡と、溝にこぼれ落ちた雪が見えます。",
+          "ko": "07번 설상 운송차가 앞서 계곡을 가로지릅니다. 지면 가까이에서는 궤도가 단단한 눈을 깨 양옆에 쌓는 모습이 보입니다. 함미 위에서 내려다보면 여섯 줄의 궤도 자국 사이로 톱니 무늬와 다시 떨어진 눈 조각이 드러납니다.",
+          "ru": "Перед кораблём долину пересекает снегоболотоход № 07. У земли видно, как гусеницы взламывают наст и отбрасывают снег в стороны. Над кормой различимы шесть колей, отпечатки траков и осыпавшийся в борозды снег."
+        },
+        "thumb": "./assets/projects/rhodes/snow-thumb.jpg",
+        "images": [
+          {
+            "src": "./assets/projects/rhodes/snow-crossing-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "重舰破雪 · 罗德岛号与 07 号运输车",
+              "en": "Rhodes Island and Transport 07",
+              "ja": "ロドス艦と雪上輸送車07号",
+              "ko": "로도스 아일랜드와 07번 운송차",
+              "ru": "Rhodes Island и транспорт № 07"
+            },
+            "original": "./assets/projects/rhodes/snow-crossing.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/snow-stern-small.jpg",
+            "size": [
+              1680,
+              840
+            ],
+            "caption": {
+              "zh": "舰尾回望 · 雪谷中的行进路线",
+              "en": "Looking back from the stern",
+              "ja": "艦尾から振り返る雪の谷",
+              "ko": "함미에서 돌아본 설산 계곡",
+              "ru": "Вид со стороны кормы"
+            },
+            "original": "./assets/projects/rhodes/snow-stern.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/snow-treads-small.jpg",
+            "size": [
+              1680,
+              840
+            ],
+            "caption": {
+              "zh": "履带压雪 · 冰壳在钢齿前裂开",
+              "en": "The tracks break through the snow crust",
+              "ja": "履帯の前で砕ける雪の層",
+              "ko": "궤도 앞에서 깨지는 얼어붙은 눈",
+              "ru": "Наст под гусеницами"
+            },
+            "original": "./assets/projects/rhodes/snow-treads.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/snow-trails-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "俯视舰尾 · 六道雪辙",
+              "en": "Six tracks in the snow, seen from above",
+              "ja": "俯瞰で見る6本の轍",
+              "ko": "위에서 본 여섯 줄의 궤도 자국",
+              "ru": "Шесть колей с высоты"
+            },
+            "original": "./assets/projects/rhodes/snow-trails.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/snow-truck-cab-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "极夜驾驶舱 · 从 07 号运输车里看向陆行舰（早期场景）",
+              "en": "Inside Transport 07 · the landship through the windshield",
+              "ja": "輸送車07号の運転席から見たロドス艦",
+              "ko": "07번 운송차 운전석에서 본 육상함",
+              "ru": "Корабль из кабины транспорта № 07"
+            },
+            "original": "./assets/projects/rhodes/snow-truck-cab.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/snow-clay-small.jpg",
+            "size": [
+              1680,
+              821
+            ],
+            "caption": {
+              "zh": "雪山场景 · Blender 白模视口",
+              "en": "Snow pass · Blender clay viewport",
+              "ja": "雪山のシーン・Blenderのソリッド表示",
+              "ko": "설산 장면 · Blender 화이트 모델",
+              "ru": "Снежный перевал · белая модель в Blender"
+            },
+            "original": "./assets/projects/rhodes/snow-clay.jpg",
+            "wide": true
+          }
+        ]
+      },
+      {
+        "slug": "ship",
+        "label": {
+          "zh": "独立舰体",
+          "en": "Landship",
+          "ja": "艦体",
+          "ko": "독립 함체",
+          "ru": "Корабль"
+        },
+        "title": {
+          "zh": "独立舰体 · 结构与装配",
+          "en": "Landship · Structure and assembly",
+          "ja": "艦体・構造と組み立て",
+          "ko": "독립 함체 · 구조와 조립",
+          "ru": "Корабль · Конструкция и сборка"
+        },
+        "description": {
+          "zh": "在棚拍光线下，沿着舷侧能数出七组外排轮架。每组两支缓冲缸，上端的销轴穿过舷侧耳板，下端连到轮架。第九版把这套结构装到了两舷，共 28 支缓冲缸。近景里还能看到每只负重轮的导靴和油管。",
+          "en": "In the studio view you can count seven outer bogies on each side. Each carries two dampers, pinned to the hull above and the bogie below. Version 09 has 28 dampers in all. Close views reveal the guide shoes and hydraulic lines at the road wheels.",
+          "ja": "スタジオ照明の下では、左右の舷に外側の台車が7組ずつ並んでいるのがわかります。各台車には船体側のブラケットと台車をつなぐダンパーが2本。第9版では合計28本を取り付けました。近くでは転輪のガイドと油圧配管も見えます。",
+          "ko": "스튜디오 조명 아래에서 보면 양쪽 현측에 외측 대차가 일곱 개씩 보입니다. 대차마다 완충기 두 개가 위로는 선체의 브래킷에, 아래로는 대차에 연결됩니다. 9차 버전에는 모두 28개가 달려 있습니다. 가까이에서는 전륜의 가이드와 유압 배관까지 보입니다.",
+          "ru": "При студийном свете вдоль каждого борта можно насчитать семь наружных тележек. На каждой по два амортизатора. Сверху они закреплены на проушинах корпуса, снизу на раме тележки. В девятой версии их 28. Вблизи видны направляющие и гидравлические трубки опорных катков."
+        },
+        "thumb": "./assets/projects/rhodes/ship-thumb.jpg",
+        "images": [
+          {
+            "src": "./assets/projects/rhodes/landship-overview-v09-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第九版 · 独立舰体全貌",
+              "en": "V09 · The complete landship",
+              "ja": "第9版・艦体全景",
+              "ko": "9차 · 함체 전경",
+              "ru": "Версия 09 · Общий вид корабля"
+            },
+            "original": "./assets/projects/rhodes/landship-overview-v09.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/outboard-suspension-v09-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第九版 · 舷侧双缸与承力支座",
+              "en": "V09 · Twin dampers and mounts",
+              "ja": "第9版・一対のダンパーと取付座",
+              "ko": "9차 · 한 쌍의 완충기와 지지대",
+              "ru": "Версия 09 · Парные амортизаторы и опоры"
+            },
+            "original": "./assets/projects/rhodes/outboard-suspension-v09.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/road-wheels-v09-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第九版 · T03 轮架的五只负重轮",
+              "en": "V09 · Five road wheels on bogie T03",
+              "ja": "第9版・T03台車の5つの転輪",
+              "ko": "9차 · T03 대차의 전륜 다섯 개",
+              "ru": "Версия 09 · Пять опорных катков тележки T03"
+            },
+            "original": "./assets/projects/rhodes/road-wheels-v09.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/stern-tower-v08-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第八版 · 舰尾塔架与甲板检修口",
+              "en": "V08 · Aft tower and deck access",
+              "ja": "第8版・艦尾の塔と甲板の点検口",
+              "ko": "8차 · 함미 타워와 갑판 점검구",
+              "ru": "Версия 08 · Кормовая башня и палубный люк"
+            },
+            "original": "./assets/projects/rhodes/stern-tower-v08.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/bridge-windows-v03-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第三版 · 舰桥窗后的仪表台",
+              "en": "V03 · Consoles behind the bridge windows",
+              "ja": "第3版・艦橋の窓越しに見る計器盤",
+              "ko": "3차 · 함교 창 너머의 계기판",
+              "ru": "Версия 03 · Приборы за окнами рубки"
+            },
+            "original": "./assets/projects/rhodes/bridge-windows-v03.jpg"
+          },
+          {
+            "src": "./assets/projects/rhodes/bow-fans-v05-small.jpg",
+            "size": [
+              1680,
+              945
+            ],
+            "caption": {
+              "zh": "第五版 · 嵌入舰首舱壁的风机与护网",
+              "en": "V05 · Recessed fans and guards in the bow bulkhead",
+              "ja": "第5版・艦首の隔壁に組み込んだファンと保護網",
+              "ko": "5차 · 함수 격벽에 들어간 팬과 보호망",
+              "ru": "Версия 05 · Вентиляторы и защитные решётки в носовой переборке"
+            },
+            "original": "./assets/projects/rhodes/bow-fans-v05.jpg",
+            "wide": true
+          }
+        ]
+      },
+      {
+        "slug": "desert",
+        "label": {
+          "zh": "荒原初版",
+          "en": "Wasteland",
+          "ja": "荒野",
+          "ko": "황야",
+          "ru": "Пустошь"
+        },
+        "title": {
+          "zh": "荒原 · 早期版本",
+          "en": "Wasteland · Early studies",
+          "ja": "荒野・初期の試作",
+          "ko": "황야 · 초기 작업",
+          "ru": "Пустошь · Ранние работы"
+        },
+        "description": {
+          "zh": "最初我把舰体放在空旷的荒原，尝试从不同角度辨认它的轮廓。白天看甲板与履带之间的比例，入夜后看舰桥、舷窗和机库的灯光。",
+          "en": "I first set the ship on an open plain to study its silhouette. Daylight made the proportions of the deck and tracks easy to read. At night I worked with light from the bridge, portholes and hangar.",
+          "ja": "最初は開けた荒野に艦を置いて、さまざまな角度から輪郭を確かめました。昼は甲板と履帯の比率を、夜は艦橋や舷窓、格納庫の明かりを見ています。",
+          "ko": "처음에는 탁 트인 황야에 배를 놓고 여러 각도에서 윤곽을 살폈습니다. 낮에는 갑판과 궤도의 비율을, 밤에는 함교와 선창, 격납고의 불빛을 확인했습니다.",
+          "ru": "Сначала я поместил корабль на открытую равнину, чтобы рассмотреть его силуэт с разных сторон. Днём изучал пропорции палубы и гусениц, ночью настраивал освещение рубки, иллюминаторов и ангара."
+        },
+        "thumb": "./assets/projects/rhodes-thumb.jpg",
+        "images": [
+          {
+            "src": "./assets/projects/rhodes-1.jpg",
+            "wide": true,
+            "caption": {
+              "zh": "荒原中的罗德岛号",
+              "en": "Rhodes Island in the desert",
+              "ja": "荒野のロドス艦",
+              "ko": "황야의 로도스 아일랜드",
+              "ru": "Rhodes Island в пустоши"
+            },
+            "size": [
+              1600,
+              1067
+            ]
+          },
+          {
+            "src": "./assets/projects/rhodes-2.jpg",
+            "caption": {
+              "zh": "船尾与上层结构",
+              "en": "Stern and superstructure",
+              "ja": "船尾と上部構造",
+              "ko": "선미와 상부 구조",
+              "ru": "Кормовая часть и надстройки"
+            },
+            "size": [
+              1600,
+              1067
+            ]
+          },
+          {
+            "src": "./assets/projects/rhodes-3.jpg",
+            "caption": {
+              "zh": "夜间灯光",
+              "en": "Night lighting",
+              "ja": "夜間照明",
+              "ko": "야간 조명",
+              "ru": "Ночное освещение"
+            },
+            "size": [
+              1600,
+              900
+            ]
+          }
+        ]
+      }
+    ]
   },
   {
     "slug": "t84",

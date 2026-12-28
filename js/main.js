@@ -1,9 +1,9 @@
 import * as THREE from 'three';
 import { Reflector } from 'three/addons/Reflector.js';
-import { buildScene } from './scene.js?v=567c409571fd';
-import { sample } from './path.js?v=567c409571fd';
-import { isNight } from './theme.js?v=567c409571fd';
-import { createPortalPanels } from './portal-panels.js?v=567c409571fd';
+import { buildScene } from './scene.js?v=16246420bdfd';
+import { sample } from './path.js?v=16246420bdfd';
+import { isNight } from './theme.js?v=16246420bdfd';
+import { createPortalPanels } from './portal-panels.js?v=16246420bdfd';
 
 const $ = (s) => document.querySelector(s);
 const $$ = (s) => [...document.querySelectorAll(s)];

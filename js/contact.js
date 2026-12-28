@@ -1,4 +1,4 @@
-import { translate } from './i18n.js?v=567c409571fd';
+import { translate } from './i18n.js?v=16246420bdfd';
 
 const dialog = document.querySelector('#wechat-dialog');
 const openButton = document.querySelector('#wechat-open');

@@ -1,4 +1,4 @@
-import { translate } from './i18n.js?v=567c409571fd';
+import { translate } from './i18n.js?v=16246420bdfd';
 
 const root = document.documentElement;
 const button = document.querySelector('#theme-toggle');

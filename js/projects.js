@@ -1,5 +1,5 @@
-import { projects } from './project-data.js?v=567c409571fd';
-import { currentLanguage, translate } from './i18n.js?v=567c409571fd';
+import { projects } from './project-data.js?v=16246420bdfd';
+import { currentLanguage, translate } from './i18n.js?v=16246420bdfd';
 
 const list = document.querySelector('.project-list');
 const reader = document.querySelector('#project-reader');
@@ -46,6 +46,7 @@ function createFigure(image, language, loading = 'lazy') {
   link.target = '_blank';
   link.rel = 'noopener';
   const picture = document.createElement('img');
+  if (image.size) [picture.width, picture.height] = image.size;
   picture.src = image.src;
   picture.alt = image.caption[language];
   picture.loading = loading;
@@ -57,8 +58,85 @@ function createFigure(image, language, loading = 'lazy') {
   return figure;
 }
 
+// Illustrated contents stay inside the existing project reader and its back stack.
+function chapterLink(project, slug, text) {
+  const link = document.createElement('a');
+  link.href = '#project/' + project.slug + (slug ? '/' + slug : '');
+  link.dataset.chapterLink = slug;
+  link.textContent = text;
+  return link;
+}
+
+function backToContents(project) {
+  const link = chapterLink(project, '', '↑');
+  link.setAttribute('aria-label', translate('projectContent'));
+  return link;
+}
+
+function renderChapters(project, language, nav, gallery, processLabel) {
+  const index = document.createElement('div');
+  index.className = 'chapter-index';
+  const stories = project.chapters.map((chapter, i) => {
+    const link = chapterLink(project, chapter.slug, chapter.label[language]);
+    const thumb = document.createElement('img');
+    thumb.src = chapter.thumb;
+    thumb.alt = '';
+    thumb.decoding = 'async';
+    link.prepend(thumb);
+    index.append(link);
+
+    const section = document.createElement('section');
+    section.className = 'project-chapter';
+    section.dataset.chapter = chapter.slug;
+    const heading = document.createElement('h2');
+    heading.id = 'chapter-' + chapter.slug;
+    section.setAttribute('aria-labelledby', heading.id);
+    const number = document.createElement('span');
+    number.textContent = String(i + 1).padStart(2, '0');
+    number.setAttribute('aria-hidden', 'true');
+    heading.append(number, chapter.title[language], backToContents(project));
+    const text = document.createElement('p');
+    text.textContent = chapter.description[language];
+    const images = document.createElement('div');
+    images.className = 'chapter-images';
+    images.append(...chapter.images.map((image, j) =>
+      createFigure(image, language, !i && !j ? 'eager' : 'lazy')));
+    section.append(heading, text, images);
+    return section;
+  });
+  const meta = document.createElement('div');
+  meta.className = 'chapter-meta';
+  const tools = document.createElement('span');
+  tools.textContent = project.medium;
+  meta.append(tools, chapterLink(project, 'process', processLabel + ' ↓'));
+  nav.replaceChildren(meta, index);
+  gallery.replaceChildren(...stories);
+}
+
+function jumpToChapter(slug) {
+  const target = slug === 'process' ? content.querySelector('.project-process') :
+    [...content.querySelectorAll('.project-chapter')].find(section => section.dataset.chapter === slug);
+  if (!target) {
+    reader.scrollTop = 0;
+    close.focus({ preventScroll: true });
+    return;
+  }
+  target.tabIndex = -1;
+  target.focus({ preventScroll: true });
+  target.scrollIntoView({ block: 'start' });
+}
+
+content.addEventListener('click', event => {
+  const link = event.target.closest('[data-chapter-link]');
+  if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  history.replaceState(history.state, '', link.hash);
+  jumpToChapter(link.dataset.chapterLink);
+});
+
 function renderProject(project) {
   const language = contentLanguage();
+  content.classList.toggle('has-chapters', !!project.chapters);
   content.lang = language;
   content.dir = 'ltr';
   close.setAttribute('aria-label', translate('back'));
@@ -92,20 +170,31 @@ function renderProject(project) {
 
   const sections = content.querySelector('.project-sections');
   sections.setAttribute('aria-label', translate('projectContent'));
-  sections.querySelector('[data-project-scroll=".project-gallery"]').hidden = !project.gallery.length;
-  sections.querySelector('[data-project-scroll=".project-gallery"]').textContent =
-    translate('gallery');
   const processLabel = project.process.label?.[language] || translate('makingOf');
-  sections.querySelector('[data-project-scroll=".project-process"]').textContent = processLabel;
-
   const gallery = reader.querySelector('.project-gallery');
-  gallery.hidden = !project.gallery.length;
-  gallery.dataset.layout = 'landscape';
-  gallery.replaceChildren(...project.gallery.map((image, index) =>
-    createFigure(image, language, index === 0 ? 'eager' : 'lazy')
-  ));
+  gallery.dataset.layout = project.chapters ? 'chapters' : 'landscape';
+  if (project.chapters) {
+    renderChapters(project, language, sections, gallery, processLabel);
+  } else {
+    const buttons = [];
+    if (project.gallery.length) buttons.push(['.project-gallery', translate('gallery')]);
+    buttons.push(['.project-process', processLabel]);
+    sections.replaceChildren(...buttons.map(([selector, text]) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.projectScroll = selector;
+      button.textContent = text;
+      return button;
+    }));
+    gallery.hidden = !project.gallery.length;
+    gallery.replaceChildren(...project.gallery.map((image, index) =>
+      createFigure(image, language, index === 0 ? 'eager' : 'lazy')
+    ));
+  }
 
-  content.querySelector('#project-process-title').textContent = processLabel;
+  const processTitle = content.querySelector('#project-process-title');
+  processTitle.textContent = processLabel;
+  if (project.chapters) processTitle.append(backToContents(project));
   content.querySelector('.project-tools').textContent = typeof project.process.tools === 'string'
     ? project.process.tools : project.process.tools[language];
   content.querySelector('.project-process-steps').replaceChildren(
@@ -142,7 +231,7 @@ content.querySelector('.project-sections').addEventListener('click', event => {
 });
 
 function route() {
-  const slug = location.hash.startsWith('#project/') ? location.hash.slice(9) : null;
+  const [slug, chapter] = location.hash.startsWith('#project/') ? location.hash.slice(9).split('/') : [];
   const project = projects.find(item => item.slug === slug);
   if (project) {
     if (reader.hidden) returnScroll = scrollY;
@@ -153,7 +242,16 @@ function route() {
     }
     reader.hidden = false;
     document.documentElement.classList.add('viewing-project');
-    close.focus({ preventScroll: true });
+    if (active.chapters && chapter) {
+      jumpToChapter(chapter);
+      const hash = location.hash;
+      document.fonts.ready.then(() => {
+        if (location.hash === hash && active === project) jumpToChapter(chapter);
+      });
+    } else {
+      if (project.chapters) reader.scrollTop = 0;
+      close.focus({ preventScroll: true });
+    }
   } else if (!reader.hidden) {
     reader.hidden = true;
     document.documentElement.classList.remove('viewing-project');

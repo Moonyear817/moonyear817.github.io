@@ -35,6 +35,7 @@ node serve.mjs
 - `js/portal-panels.js`、`portal-panels.css`：三组门内模块的位置、透视、门洞裁切及当前分支的呈现方式。
 - `js/scene.js`、`js/path.js`、`js/main.js`：三维场景与滚动镜头。
 - `js/project-data.js`：三个项目入口及四个建模作品的中、英、日、韩、俄语介绍与制作过程。
+- `#project/rhodes` 可以加上 `/valley`、`/snow`、`/ship`、`/desert` 或 `/process` 直达各章节。图集使用 `src` 预览，点击后打开 `original` 指定的大图。
 - `js/reader.js`、`js/glyph-rain.js`：阅读页与延迟渐密落字。
 - `js/article-data.js`：《Hello Charlotte》中文小说全文；入口为 `#read/hello-charlotte`。
 - `js/locales.js`、`js/i18n.js`、`js/theme.js`：语言与主题。

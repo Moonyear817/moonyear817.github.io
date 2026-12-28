@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { mergeGeometries } from 'three/addons/BufferGeometryUtils.js';
-import { pathXZ } from './path.js?v=567c409571fd';
+import { pathXZ } from './path.js?v=16246420bdfd';
 
 // ───────────────────────── 配色：只有红、白、黑 ─────────────────────────
 // 每个材质三档颜色：受光面 / 侧光面 / 背光面。面朝向决定用哪一档，
