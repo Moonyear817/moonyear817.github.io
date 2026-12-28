@@ -1,5 +1,5 @@
-import { projects } from './project-data.js?v=a9e787d63588';
-import { currentLanguage, translate } from './i18n.js?v=a9e787d63588';
+import { projects } from './project-data.js?v=567c409571fd';
+import { currentLanguage, translate } from './i18n.js?v=567c409571fd';
 
 const list = document.querySelector('.project-list');
 const reader = document.querySelector('#project-reader');
@@ -40,8 +40,9 @@ function renderList() {
 
 function createFigure(image, language, loading = 'lazy') {
   const figure = document.createElement('figure');
+  if (image.wide) figure.classList.add('wide');
   const link = document.createElement('a');
-  link.href = image.src;
+  link.href = image.original || image.src;
   link.target = '_blank';
   link.rel = 'noopener';
   const picture = document.createElement('img');

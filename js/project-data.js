@@ -27,11 +27,11 @@ export const projects = [
       "ru": "Сухопутный корабль Rhodes Island"
     },
     "description": {
-      "zh": "以《明日方舟》罗德岛号为参考的陆行舰复刻，围绕舰体比例、分板、履带与灯具逐步完善细节。展示荒原中的完整舰体、船尾与夜间灯光。",
-      "en": "A landship study based on Rhodes Island from Arknights, developed through hull proportions, paneling, tracks and lighting. The gallery presents the ship in a desert setting and at night.",
-      "ja": "『アークナイツ』のロドス艦を参考にした陸上艦の再現。船体の比率、外板の分割、履帯、照明器具を順に調整しました。荒野の全景、船尾、夜間照明を掲載しています。",
-      "ko": "『명일방주』의 로도스 아일랜드를 참고한 육상함 재현 작업입니다. 선체 비율, 외판 분할, 궤도와 조명 기구를 단계적으로 다듬었습니다. 황야의 전체 선체, 선미와 야간 조명을 전시합니다.",
-      "ru": "Воссоздание сухопутного корабля Rhodes Island из Arknights. Пропорции корпуса, панели, гусеницы и светильники прорабатывались поэтапно. В галерее представлены корабль в пустоши, кормовая часть и ночное освещение."
+      "zh": "以《明日方舟》的罗德岛号为参考，逐步打磨舰体比例、装甲分板、履带和灯具。图集收录了四号谷地的白模全景，以及荒原、舰尾和夜间灯光的渲染图。",
+      "en": "A study of the Rhodes Island landship from Arknights, from hull proportions and armor panels to tracks and lighting. The gallery includes a clay view of Valley IV, desert and stern views, and a night render.",
+      "ja": "『アークナイツ』のロドス艦を参考に、船体の比率や外装パネルの分割、履帯、照明を作り込みました。四号谷地の白模型の全景と、荒野、船尾、夜間照明のレンダリングを掲載しています。",
+      "ko": "『명일방주』의 로도스 아일랜드 육상함을 참고해 선체 비율과 장갑판 분할, 궤도, 조명 등을 다듬었습니다. 4번 협곡의 화이트 모델 전경과 황야, 선미, 야간 조명 렌더링을 담았습니다.",
+      "ru": "Модель сухопутного корабля Rhodes Island из Arknights. Я проработал пропорции корпуса, броневые панели, гусеницы и освещение. В галерее можно увидеть белую модель в Долине IV, корабль в пустоши, вид с кормы и ночную сцену."
     },
     "credit": {
       "zh": "角色与世界观来自《明日方舟》，模型与画面为同人制作。",
@@ -43,7 +43,19 @@ export const projects = [
     "thumb": "./assets/projects/rhodes-thumb.jpg",
     "gallery": [
       {
+        "src": "./assets/projects/rhodes-valley-iv-preview.jpg",
+        "original": "./assets/projects/rhodes-valley-iv-blender.png",
+        "caption": {
+          "zh": "四号谷地 · 峡口全景｜Blender 白模视口，28 mm",
+          "en": "Valley IV · Gorge panorama | Blender clay viewport, 28 mm",
+          "ja": "四号谷地・峡谷入口の全景｜Blenderのソリッド表示、28 mm",
+          "ko": "4번 협곡 입구 전경 · Blender 화이트 모델 뷰포트, 28 mm",
+          "ru": "Долина IV · Панорама ущелья в Blender, белая модель, 28 мм"
+        }
+      },
+      {
         "src": "./assets/projects/rhodes-1.jpg",
+        "wide": true,
         "caption": {
           "zh": "荒原中的罗德岛号",
           "en": "Rhodes Island in the desert",
