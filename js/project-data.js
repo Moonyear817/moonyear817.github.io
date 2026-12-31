@@ -2,6 +2,18 @@ export const projects = [
   {
     "slug": "modeling",
     "collection": true,
+    "links": [
+      {
+        "url": "https://www.ggac.com/user/1008216",
+        "label": {
+          "zh": "GGAC 个人主页",
+          "en": "GGAC Profile",
+          "ja": "GGAC プロフィール",
+          "ko": "GGAC 프로필",
+          "ru": "Профиль GGAC"
+        }
+      }
+    ],
     "title": {
       "zh": "建模作品集",
       "en": "3D Portfolio",
@@ -19,6 +31,22 @@ export const projects = [
   },
   {
     "slug": "rhodes",
+    "links": [
+      {
+        "url": "https://www.ggac.com/work/detail/1941690",
+        "label": {
+          "zh": "GGAC 设定集",
+          "en": "GGAC Design Atlas",
+          "ja": "GGAC 設定資料集",
+          "ko": "GGAC 설정집",
+          "ru": "Артбук на GGAC"
+        }
+      },
+      {
+        "url": "https://www.artstation.com/artwork/gwoBPm",
+        "label": "ArtStation"
+      }
+    ],
     "title": {
       "zh": "罗德岛号",
       "en": "Rhodes Island Landship",

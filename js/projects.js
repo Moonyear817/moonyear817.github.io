@@ -1,5 +1,5 @@
-import { projects } from './project-data.js?v=16246420bdfd';
-import { currentLanguage, translate } from './i18n.js?v=16246420bdfd';
+import { projects } from './project-data.js?v=49419e05ddd7';
+import { currentLanguage, translate } from './i18n.js?v=49419e05ddd7';
 
 const list = document.querySelector('.project-list');
 const reader = document.querySelector('#project-reader');
@@ -153,19 +153,26 @@ function renderProject(project) {
     content.querySelector(selector).hidden = !!project.collection;
   }
 
-  let repository = content.querySelector('.project-repository');
-  if (!repository) {
-    repository = document.createElement('a');
-    repository.className = 'project-repository';
-    repository.target = '_blank';
-    repository.rel = 'noopener noreferrer';
-    content.querySelector('.project-description').after(repository);
+  let links = content.querySelector('.project-repository');
+  if (!links) {
+    links = document.createElement('div');
+    links.className = 'project-repository';
+    content.querySelector('.project-description').after(links);
   }
-  repository.hidden = !project.repository;
-  if (project.repository) {
-    repository.href = project.repository;
-    repository.textContent = translate('sourceCode');
+  links.replaceChildren();
+  const destinations = project.repository
+    ? [{ url: project.repository, label: translate('sourceCode') }]
+    : project.links || [];
+  for (const { url, label } of destinations) {
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = typeof label === 'string' ? label : label[language];
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    if (links.childElementCount) links.append('\u2003');
+    links.append(link);
   }
+  links.hidden = !destinations.length;
   if (project.collection) return;
 
   const sections = content.querySelector('.project-sections');

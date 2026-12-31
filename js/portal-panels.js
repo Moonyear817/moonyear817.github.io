@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { sample } from './path.js?v=16246420bdfd';
+import { sample } from './path.js?v=49419e05ddd7';
 
 // Original spatial-exhibit proposal. All windows are placed once in world
 // space. No entrance animation, retreat, camera following or animated scaling.
